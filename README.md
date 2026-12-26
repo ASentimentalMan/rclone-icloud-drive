@@ -193,5 +193,8 @@ Please see the [rclone website](https://rclone.org/) for:
 
 ## License
 
-This is free software under the terms of the MIT license (check the
-[COPYING file](/COPYING) included in this package).
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+This fork and its modifications are licensed under the **MIT + No Capture License (`MITNC-1.1`)** (see [LICENSE](/LICENSE)).
+
+Upstream [rclone/rclone](https://github.com/rclone/rclone) code remains under its original MIT license (see [LICENSE.rclone](/LICENSE.rclone)).
