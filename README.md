@@ -108,8 +108,10 @@ reference](docs/rclone-icloud-drive-commands.md).
 
 This project is based on [rclone](https://github.com/rclone/rclone), an
 open-source command-line program for managing files across cloud storage
-providers. Upstream attribution and the MIT license remain unchanged. This
-fork is not an official rclone release.
+providers. Upstream attribution and the original rclone MIT license are preserved in
+[LICENSE.rclone](/LICENSE.rclone), while this fork and its modifications are
+licensed under [MITNC-1.1](/LICENSE). This fork is not an official rclone
+release.
 
 ## Storage providers
 
@@ -283,5 +285,8 @@ Please see the [rclone website](https://rclone.org/) for:
 
 ## License
 
-This is free software under the terms of the MIT license (check the
-[COPYING file](/COPYING) included in this package).
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+This fork and its modifications are licensed under the **MIT + No Capture License (`MITNC-1.1`)** (see [LICENSE](/LICENSE)).
+
+Upstream [rclone/rclone](https://github.com/rclone/rclone) code remains under its original MIT license (see [LICENSE.rclone](/LICENSE.rclone)).
